@@ -19,7 +19,7 @@ export default function App() {
       window.history.replaceState(
         null,
         '',
-        `/harshit-editer${window.location.search}${window.location.hash}`
+        `/harshit-sky${window.location.search}${window.location.hash}`
       );
     }
   }, []);

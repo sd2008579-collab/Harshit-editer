@@ -76,7 +76,7 @@ export function AboutSection() {
               Crafting visuals that hold attention from the very first frame.
             </h2>
             <p className="mt-5 text-base leading-relaxed text-zinc-400">
-              I&apos;m <strong className="font-semibold text-zinc-100">Harshit Editer</strong>, a
+              I&apos;m <strong className="font-semibold text-zinc-100">Harshit Sky</strong>, a
               creative video editor, visual designer, and web developer passionate about narrative
               pacing, kinetic motion design, and clean modern websites.
             </p>

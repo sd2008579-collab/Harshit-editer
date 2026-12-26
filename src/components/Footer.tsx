@@ -5,12 +5,12 @@ export function Footer() {
         <div className="flex items-center gap-2.5">
           <img
             src="/assets/aistudio/WhatsApp_Image_2026-12-25_at_1.41.31_PM_1475d14d.jpeg"
-            alt="Harshit Editer Logo"
+            alt="Harshit Sky Logo"
             referrerPolicy="no-referrer"
             className="h-7 w-7 rounded-full object-cover ring-1 ring-fuchsia-400/55 shrink-0"
           />
           <p className="text-xs text-zinc-400">
-            &copy; 2026 Harshit Editer. All Rights Reserved.
+            &copy; 2026 Harshit Sky. All Rights Reserved.
           </p>
         </div>
 

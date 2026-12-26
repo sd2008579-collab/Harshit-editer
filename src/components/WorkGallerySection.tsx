@@ -38,7 +38,7 @@ function CustomProjectArtwork({ type }: { type: PortfolioProject['customVisualTy
               <span className="h-2 w-2 rounded-full bg-purple-400" />
               <span className="h-2 w-2 rounded-full bg-orange-400" />
             </div>
-            <span className="font-mono-tabular text-[9px] text-zinc-400">/harshit-editer</span>
+            <span className="font-mono-tabular text-[9px] text-zinc-400">/harshit-sky</span>
           </div>
           <div className="p-3.5 space-y-2.5">
             <div className="flex items-center gap-2">

@@ -71,13 +71,13 @@ export function HeroSection({ onWatchShowreel, onExploreWork }: HeroSectionProps
             className="flex flex-col justify-center lg:col-span-6"
           >
             <p className="text-xs font-medium tracking-[0.16em] text-fuchsia-400 uppercase">
-              Harshit Editer · Post-Production Studio
+              Harshit Sky · Post-Production Studio
             </p>
 
             <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08] [text-wrap:balance]">
               Hi, I&apos;m{' '}
               <span className="bg-gradient-to-r from-purple-400 via-pink-500 to-amber-400 bg-clip-text text-transparent">
-                Harshit Editer
+                Harshit Sky
               </span>
             </h1>
 
@@ -148,7 +148,7 @@ export function HeroSection({ onWatchShowreel, onExploreWork }: HeroSectionProps
                 {!imageError ? (
                   <img
                     src={HERO_STUDIO_IMAGE}
-                    alt="Harshit Editer color grading and cinema editing suite"
+                    alt="Harshit Sky color grading and cinema editing suite"
                     referrerPolicy="no-referrer"
                     onError={() => setImageError(true)}
                     className="h-full w-full object-cover saturate-[1.12] contrast-[1.06] transition-transform duration-500 ease-out group-hover:scale-[1.03]"
@@ -157,7 +157,7 @@ export function HeroSection({ onWatchShowreel, onExploreWork }: HeroSectionProps
                   <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#230e36] via-[#0a060f] to-[#2c1209] p-8 text-center">
                     <Film className="h-12 w-12 text-fuchsia-400 mb-3" />
                     <p className="font-display text-lg font-semibold text-white">
-                      Harshit Editer Studio Suite
+                      Harshit Sky Studio Suite
                     </p>
                   </div>
                 )}

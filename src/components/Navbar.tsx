@@ -30,11 +30,11 @@ export function Navbar({ onHireClick }: NavbarProps) {
         >
           <img
             src="/assets/aistudio/WhatsApp_Image_2026-12-25_at_1.41.31_PM_1475d14d.jpeg"
-            alt="Harshit Editer Logo"
+            alt="Harshit Sky Logo"
             referrerPolicy="no-referrer"
             className="h-9 w-9 rounded-full object-cover ring-1 ring-fuchsia-400/70 shadow-[0_0_16px_-2px_rgba(236,72,153,0.65)] shrink-0"
           />
-          <span>Harshit Editer</span>
+          <span>Harshit Sky</span>
         </a>
 
         {/* Zone 2: Concise single-line navigation links */}

@@ -66,7 +66,7 @@ export function ContactSection({ selectedService }: ContactSectionProps) {
   };
 
   const whatsappText = encodeURIComponent(
-    `Hi Harshit Editer! I'm ${name || 'interested in a project'} and would like to discuss ${service}.${
+    `Hi Harshit Sky! I'm ${name || 'interested in a project'} and would like to discuss ${service}.${
       message ? ` Brief: ${message}` : ''
     }`
   );
@@ -232,7 +232,7 @@ export function ContactSection({ selectedService }: ContactSectionProps) {
                     <Check className="h-7 w-7" />
                   </div>
                   <h3 className="mt-5 font-display text-2xl font-bold text-white">
-                    Brief Prepared for Harshit Editer
+                    Brief Prepared for Harshit Sky
                   </h3>
                   <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-zinc-400">
                     Thanks, <span className="text-zinc-200 font-medium">{name}</span>. Your{' '}
